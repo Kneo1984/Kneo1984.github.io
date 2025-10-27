@@ -1,0 +1,180 @@
+/* =========================================================
+   Datei: style.css
+   Projekt: DATAMASTER 360X – Lokale Datenintelligenz
+   Zweck: Gemeinsames Design für alle HTML-Seiten
+   Autor: Dennis Maier (KNEO)
+   System: AUREON Private Core / v2.0.0
+   ========================================================= */
+
+/* Grundlayout – Schrift, Farben, Abstände */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #ffffff;          /* Weißer Hintergrund */
+    color: #000000;                     /* Schwarzer Text */
+    line-height: 1.6;
+}
+
+/* Einheitlicher Container für alle Inhalte */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Kopfbereich – mit optionaler kleiner Variante */
+.header {
+    background-color: #000000;          /* Schwarzer Hintergrund */
+    color: #ffffff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.header.small {
+    padding: 50px 20px;
+}
+
+.header h1 {
+    font-size: 2.4em;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.header .subtitle {
+    color: #F25C05;                     /* Orange Akzent */
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+/* Abschnittstitel */
+h2 {
+    color: #F25C05;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* Standardabsätze */
+p {
+    margin-bottom: 15px;
+}
+
+/* Philosophie-Abschnitt */
+.philosophy {
+    background-color: #f7f7f7;
+    padding: 60px 0;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #F25C05;          /* Orange Hintergrund */
+    color: #ffffff;                     /* Weiße Schrift */
+    padding: 12px 28px;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+    background-color: #000000;          /* Beim Hover schwarz */
+    color: #ffffff;
+}
+
+/* Angebot-Boxen */
+.offers {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+.offer-box {
+    border: 1px solid #e0e0e0;
+    border-left: 6px solid #F25C05;
+    padding: 20px 25px;
+    margin-bottom: 30px;
+    background-color: #fafafa;
+}
+
+.offer-box h2 {
+    margin-top: 0;
+}
+
+.offer-box p.price {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #F25C05;
+}
+
+/* Intro / allgemeine Textabschnitte */
+.intro, .privacy {
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+/* Kontaktformular */
+.contact-form {
+    background-color: #f9f9f9;
+    padding: 60px 0;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-top: 5px;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form input[type="submit"] {
+    width: fit-content;
+    align-self: flex-start;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Rücklink-Abschnitt */
+.backlink {
+    text-align: center;
+    padding: 40px 0;
+    background-color: #f7f7f7;
+}
+
+/* Fußbereich */
+.footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9em;
+}
+
+.footer .legal {
+    color: #F25C05;
+    margin-top: 5px;
+}
+
+/* Responsives Verhalten für mobile Geräte */
+@media (max-width: 600px) {
+    .header {
+        padding: 60px 10px;
+    }
+    .btn {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+        text-align: center;
+    }
+}

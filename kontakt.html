@@ -1,0 +1,103 @@
+<!-- ========================================================= -->
+<!-- Datei: kontakt.html                                       -->
+<!-- Projekt: DATAMASTER 360X – Lokale Datenintelligenz         -->
+<!-- Zweck: Kontaktaufnahme / Anfrageformular                   -->
+<!-- Autor: Dennis Maier (KNEO)                                 -->
+<!-- System: AUREON Private Core / v2.0.0                       -->
+<!-- ========================================================= -->
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt – DATAMASTER 360X</title>
+
+    <!-- Stylesheet einbinden -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ============================================ -->
+    <!-- Kopfbereich                                  -->
+    <!-- ============================================ -->
+    <header class="header small">
+        <div class="container">
+            <h1>Kontakt</h1>
+            <p class="subtitle">Sichere Kommunikation. Direkter Kontakt. Keine Zwischenstelle.</p>
+        </div>
+    </header>
+
+    <!-- ============================================ -->
+    <!-- Abschnitt: Kontakttext                       -->
+    <!-- ============================================ -->
+    <section class="intro">
+        <div class="container">
+            <p>
+                Sie möchten eine Analyse beauftragen oder Fragen zu DATAMASTER 360X stellen?
+                Nutzen Sie das folgende Formular oder schreiben Sie mir direkt per E-Mail.
+            </p>
+            <p>
+                Alle übermittelten Daten werden ausschließlich lokal verarbeitet.
+                Es findet keinerlei Speicherung oder Weitergabe über Dritte statt.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Kontaktformular                              -->
+    <!-- ============================================ -->
+    <section class="contact-form">
+        <div class="container">
+            <!-- Das Formular nutzt mailto:, öffnet die lokale Mail-App -->
+            <form action="mailto:dennis.maier.official@proton.me" method="post" enctype="text/plain">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="Name" placeholder="Ihr Name" required>
+
+                <label for="email">E-Mail-Adresse</label>
+                <input type="email" id="email" name="E-Mail" placeholder="Ihre E-Mail-Adresse" required>
+
+                <label for="message">Nachricht</label>
+                <textarea id="message" name="Nachricht" rows="6" placeholder="Ihre Nachricht oder Anfrage" required></textarea>
+
+                <input type="submit" value="Nachricht senden" class="btn">
+            </form>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Datenschutz-Hinweis                          -->
+    <!-- ============================================ -->
+    <section class="privacy">
+        <div class="container">
+            <h2>Datenschutzhinweis</h2>
+            <p>
+                Dieses Formular überträgt Ihre Angaben ausschließlich über Ihr lokales E-Mail-Programm.
+                Es werden keine Daten auf dieser Website gespeichert.
+                DATAMASTER 360X arbeitet vollständig lokal und erfüllt die Anforderungen der DSGVO
+                durch minimale Datenerhebung und maximale Transparenz.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Rückkehr-Navigation                          -->
+    <!-- ============================================ -->
+    <section class="backlink">
+        <div class="container">
+            <a href="index.html" class="btn">Zurück zur Startseite</a>
+            <a href="angebote.html" class="btn">Leistungen & Preise</a>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- Fußbereich                                   -->
+    <!-- ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Dennis Maier – DATAMASTER 360X | AUREON Core Systems</p>
+            <p class="legal">Kontakt per ProtonMail | Lokale Kommunikation – keine Cloud-Dienste.</p>
+        </div>
+    </footer>
+</body>
+</html>
